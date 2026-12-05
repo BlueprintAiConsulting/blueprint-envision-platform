@@ -23,21 +23,61 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet" />
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="/favicon.png" />
+    <!-- Favicons (Google search shows these; sizes are multiples of 48px) -->
+    <link rel="icon" href="https://blueprintenvison.app/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="48x48" href="https://blueprintenvison.app/favicon-48x48.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="https://blueprintenvison.app/favicon-96x96.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="https://blueprintenvison.app/favicon-192x192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="https://blueprintenvison.app/apple-touch-icon.png" />
+    <meta name="theme-color" content="#05060c" />
 
-    <!-- Open Graph -->
+    <!-- Open Graph (Facebook, LinkedIn, iMessage, Slack link previews) -->
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="BlueprintEnvision" />
     <meta property="og:title" content="BlueprintEnvision — Exterior Visualizer" />
-    <meta property="og:description" content="AI-powered exterior visualizer. Preview siding colors, shutters, trim, and accents on any home photo." />
-    <meta property="og:image" content="https://blueprint-envision-platform.onrender.com/og-preview.png" />
-    <meta property="og:image:width" content="1024" />
-    <meta property="og:image:height" content="1024" />
+    <meta property="og:description" content="See your home's new exterior in 30 seconds. Try new siding, shutters, trim and roofing on any home photo." />
+    <meta property="og:image" content="https://blueprintenvison.app/og-image.jpg" />
+    <meta property="og:image:secure_url" content="https://blueprintenvison.app/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="BlueprintEnvision before and after: a tan two-story home restyled with white board-and-batten siding and red shutters." />
+
+    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="BlueprintEnvision — AI-Powered Exterior Visualizer" />
-    <meta name="twitter:description" content="Preview siding colors, shutters, trim, and accents on any home photo." />
-    <meta name="twitter:image" content="https://blueprint-envision-platform.onrender.com/og-preview.png" />
+    <meta name="twitter:description" content="See your home's new exterior in 30 seconds. Try new siding, shutters, trim and roofing on any home photo." />
+    <meta name="twitter:image" content="https://blueprintenvison.app/og-image.jpg" />
+    <meta name="twitter:image:alt" content="BlueprintEnvision before and after: a tan two-story home restyled with white board-and-batten siding and red shutters." />
 
+    <!-- Structured data: site name, logo and preview image for Google -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "BlueprintEnvision",
+            "alternateName": "BlueprintEnvision Exterior Visualizer",
+            "url": "https://blueprintenvison.app/"
+          },
+          {
+            "@type": "WebApplication",
+            "name": "BlueprintEnvision — Exterior Visualizer",
+            "url": "https://blueprintenvison.app/",
+            "applicationCategory": "DesignApplication",
+            "operatingSystem": "Web",
+            "image": "https://blueprintenvison.app/og-image.jpg",
+            "description": "AI-powered exterior visualizer. Preview siding, shutters, trim, and accents on your home.",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Blueprint AI Consulting Co.",
+              "logo": "https://blueprintenvison.app/favicon-192x192.png"
+            }
+          }
+        ]
+      }
+    </script>
 
   <style>
     #splash-screen {
